@@ -1,0 +1,7 @@
+step,value
+Raw rows,110527
+Raw columns,14
+Removed: negative age,1
+Removed: appointment before scheduling date,5
+Final rows,110521
+Final columns (waiting_days added),15
